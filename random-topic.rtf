@@ -1,0 +1,126 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fnil\fcharset0 AppleColorEmoji;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww30040\viewh15640\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+  <meta charset="UTF-8">\
+  <title>Podcast Topic Generator</title>\
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+\
+  <style>\
+    body \{\
+      margin: 0;\
+      font-family: Arial, sans-serif;\
+      background: #111;\
+      color: white;\
+      display: flex;\
+      justify-content: center;\
+      align-items: center;\
+      height: 100vh;\
+      text-align: center;\
+    \}\
+\
+    .container \{\
+      max-width: 700px;\
+      padding: 40px;\
+    \}\
+\
+    h1 \{\
+      font-size: 2.5rem;\
+      margin-bottom: 20px;\
+    \}\
+\
+    #topicBox \{\
+      margin: 30px 0;\
+      padding: 30px;\
+      background: #1e1e1e;\
+      border-radius: 12px;\
+      font-size: 1.5rem;\
+      min-height: 100px;\
+      transition: opacity 0.2s ease;\
+    \}\
+\
+    button \{\
+      padding: 14px 28px;\
+      font-size: 1rem;\
+      border: none;\
+      border-radius: 8px;\
+      cursor: pointer;\
+      background: #ff4d6d;\
+      color: white;\
+    \}\
+\
+    button:hover \{\
+      opacity: 0.85;\
+    \}\
+  </style>\
+</head>\
+<body>\
+\
+  <div class="container">\
+    <h1>
+\f1 \uc0\u55356 \u57241 
+\f0  Podcast Topic Generator</h1>\
+    <div id="topicBox">Click below to generate a discussion topic</div>\
+    <button onclick="generateTopic()">Generate Topic</button>\
+  </div>\
+\
+  <script>\
+    const topics = [\
+\
+      // Big Picture\
+      "Is the creator economy sustainable long term?",\
+      "Has social media improved or damaged creativity?",\
+      "Is attention the most valuable currency today?",\
+      "Are audiences becoming more skeptical?",\
+      "Is virality still worth chasing?",\
+\
+      // Psychology & Culture\
+      "Why do people follow creators?",\
+      "What makes people trust someone online?",\
+      "Are we addicted to content?",\
+      "Does social media shape identity?",\
+      "Why is creator burnout so common?",\
+\
+      // Business & Monetization\
+      "Are followers overrated?",\
+      "Is community more powerful than audience size?",\
+      "Should creators focus on brand deals or products?",\
+      "Is passive income realistic?",\
+      "Building a personal brand vs building a company",\
+\
+      // Platforms & Trends\
+      "Is short-form content dominating too much?",\
+      "Are trends killing originality?",\
+      "Will AI replace certain types of creators?",\
+      "Is long-form content making a comeback?",\
+      "What happens if algorithms disappear?",\
+\
+      // Debate Topics\
+      "Consistency vs creativity",\
+      "Quality vs quantity",\
+      "Personal brand vs niche page",\
+      "Organic growth vs paid ads",\
+      "Authenticity vs strategy"\
+    ];\
+\
+    function generateTopic() \{\
+      const topicBox = document.getElementById("topicBox");\
+      const randomIndex = Math.floor(Math.random() * topics.length);\
+\
+      topicBox.style.opacity = 0;\
+\
+      setTimeout(() => \{\
+        topicBox.innerText = topics[randomIndex];\
+        topicBox.style.opacity = 1;\
+      \}, 150);\
+    \}\
+  </script>\
+\
+</body>\
+</html>}
